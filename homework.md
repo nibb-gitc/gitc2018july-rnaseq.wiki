@@ -44,7 +44,7 @@ less, cat, head, tail, wc, grep
 
 次に、受講生のレベルを把握するために、以下のアンケートご協力お願いします。（テストではありません）。
 
-https://docs.google.com/forms/d/e/1FAIpQLSfhgwMt5H_pJUB3hCTdB45uPL41fZ4Auz4UY2cdZNw4gKvd7A/viewform
+* [講義前アンケート(GITC統計学)](https://docs.google.com/forms/d/e/1FAIpQLSfhgwMt5H_pJUB3hCTdB45uPL41fZ4Auz4UY2cdZNw4gKvd7A/viewform)
 
 ## NGS基本フォーマット・基本ツールに関する宿題
 
