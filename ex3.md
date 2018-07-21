@@ -6,7 +6,9 @@
 
 (~/data/SS/以下にある。以下R等コマンド例ではパスは省略しているので、適宜適切なパスを指定すること。）
 
-* arab2.txt : count table　（ノーマライズはされていない）
+* arab2.txt : count table
+
+シロイヌナズナに細菌 Pseudomonasを感染させてどのように遺伝子発現が変動するかを調べた実験。6 libraries (2 groups x 3 biological replicates) のデータ。すでにマッピング済みで遺伝子毎のリードカウント（ノーマライズはされていない）がタブ区切りテキストとして提供されている。m1, m2, m3 が mock (control), h1, h2, h3 が　Pseudomonas感染。
 
 ## Inspect table with R
 
