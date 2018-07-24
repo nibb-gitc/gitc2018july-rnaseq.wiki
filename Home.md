@@ -30,8 +30,8 @@
 * [RNA-seq：トランスクリプトベース](https://github.com/nibb-gitc/gitc2018july-rnaseq/blob/master/textbook/6-GITC1807-RNAseqTranscriptBased_HO.pdf)
 * [RNA-seq：ゲノムベース](https://github.com/nibb-gitc/gitc2018july-rnaseq/blob/master/textbook/7-RNA-Seq_genome%20base_2018.pdf)
 * [多変量解析](https://github.com/nibb-gitc/gitc2018july-rnaseq/blob/master/textbook/8-multivariable_anal.pdf)
-* [RNA-seq：de novo](https://github.com/nibb-gitc/gitc2018july-rnaseq/blob/master/textbook/9-GITC1807-RNAseqDeNovo_HO.pdf)
-* [機能アノテーションと Gene Ontology 解析](https://github.com/nibb-gitc/gitc2018july-rnaseq/blob/master/textbook/10-GITC1807-Annot_GO_HO.pdf)
+* [RNA-seq：_de novo_](https://github.com/nibb-gitc/gitc2018july-rnaseq/blob/master/textbook/9-GITC1807-RNAseqDeNovo_HO.pdf)
+* [Gene Ontology 解析](https://github.com/nibb-gitc/gitc2018july-rnaseq/blob/master/textbook/10-GITC1807-Annot_GO_HO.pdf)
 
 講義資料の著作権は基礎生物学研究所に帰属します。無断転載や営利使用を禁止します。引用等のお問い合わせは重信准教授まで (shige@nibb.ac.jp) 
 
