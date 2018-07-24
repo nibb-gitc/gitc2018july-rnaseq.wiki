@@ -22,7 +22,7 @@
 
 カラー版 PDF
 
-* [[RNA-seq 入門 概論](https://github.com/nibb-gitc/gitc2018july-rnaseq/blob/master/textbook/1-GITC1807-overview_HO.pdf)]
+* [RNA-seq 入門 概論](https://github.com/nibb-gitc/gitc2018july-rnaseq/blob/master/textbook/1-GITC1807-overview_HO.pdf)
 * [NGS 基本フォーマットとツール 復習と補足]
 * [NGS 基本ツール：IGV]
 * [統計学入門]
