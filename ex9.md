@@ -10,7 +10,9 @@ TrinityはLinux上でのみ動作するので、本練習では、基生研のLi
 
 本解析に必要なソフトウェアは以下の通り。すべてbias5にインストール済みである。
 
-* Trinity (インストール場所：/bio/package/Trinityrnaseq/2.6.6)
+* Trinity (インストール場所：/bio/package/Trinityrnaseq/2.4.0)
+
+注）bias5にはより新しいTrinityもインストールされているが、今回は2.4.0を使ってください。
 
 ### Data
 
@@ -43,7 +45,7 @@ $cd ex9
 Trinityへのパスを通すために、以下のコマンドを一度だけ実行すること。（bias5ではmoduleという仕組みを使ってTrinityのバージョン管理を行っているため。）
 
 ```
-$ module load Trinityrnaseq/2.6.6
+$ module load Trinityrnaseq/2.4.0
 ```
 
 ### Input readsの準備
@@ -79,7 +81,7 @@ $ tail -f run_trinitity.log
 2) Trinityソフトウェアに含まれる　`TrinityStats.pl` でassembly 諸statisticsを計算。
 
 ```
-$ /bio/package/Trinityrnaseq/2.6.6/util/TrinityStats.pl Trinity.fasta
+$ /bio/package/Trinityrnaseq/2.4.0/util/TrinityStats.pl Trinity.fasta
 ```
 
 結果例
