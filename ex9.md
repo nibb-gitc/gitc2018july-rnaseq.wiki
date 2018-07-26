@@ -12,12 +12,6 @@ TrinityはLinux上でのみ動作するので、本練習では、基生研のLi
 
 * Trinity (インストール場所：/bio/package/Trinityrnaseq/2.6.6)
 
-Trinityへのパスを通すために、以下のコマンドを一度だけ実行すること。（bias5ではmoduleという仕組みを使ってTrinityのバージョン管理を行っているため。）
-
-```
-$ module load Trinityrnaseq/2.6.6
-```
-
 ### Data
 
 実戦演習1のデータを使う。これらのデータはbias5のホームディレクトリ直下のdataディレクトリに保存してある。
@@ -44,6 +38,12 @@ ex9ディレクトリを新しく作成しその下で解析を行おう。
 ```sh
 $mkdir ex9
 $cd ex9
+```
+
+Trinityへのパスを通すために、以下のコマンドを一度だけ実行すること。（bias5ではmoduleという仕組みを使ってTrinityのバージョン管理を行っているため。）
+
+```
+$ module load Trinityrnaseq/2.6.6
 ```
 
 ### Input readsの準備
