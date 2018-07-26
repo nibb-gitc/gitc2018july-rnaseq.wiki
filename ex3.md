@@ -10,6 +10,8 @@
 
 シロイヌナズナに細菌 Pseudomonasを感染させてどのように遺伝子発現が変動するかを調べた実験。6 libraries (2 groups x 3 biological replicates) のデータ。すでにマッピング済みで遺伝子毎のリードカウント（ノーマライズはされていない）がタブ区切りテキストとして提供されている。m1, m2, m3 が mock (control), h1, h2, h3 が　Pseudomonas感染。
 
+以下全てR環境。
+
 ## Inspect table with R
 
 R でテーブルの内容を確認し、さらにscatter plotを書いてみよう。
