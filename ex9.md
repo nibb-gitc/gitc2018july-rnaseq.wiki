@@ -12,7 +12,7 @@ TrinityはLinux上でのみ動作するので、本練習では、基生研のLi
 
 * Trinity (インストール場所：/bio/package/Trinityrnaseq/2.6.6)
 
-Trinityへのパスを通すために、以下のコマンドを一度だけ実行すること。（bias4ではmoduleという仕組みを使ってTrinityのバージョン管理を行っているため。）
+Trinityへのパスを通すために、以下のコマンドを一度だけ実行すること。（bias5ではmoduleという仕組みを使ってTrinityのバージョン管理を行っているため。）
 
 ```
 $ module load Trinityrnaseq/2.6.6
@@ -37,6 +37,7 @@ bias5サーバへ ssh ログインする。
 ```
 $ ssh course01@bias5.nibb.ac.jp
 ```
+(course01の部分は各自配布されたアカウントに置き換える）。
 
 ex9ディレクトリを新しく作成しその下で解析を行おう。
 
