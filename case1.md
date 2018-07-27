@@ -3,7 +3,7 @@
 
 de novo assembly and differential expression analysis
 
-updated: March 8, 2018
+updated: July 27, 2018
 
 Copyright: Shuji Shigenobu <shige@nibb.ac.jp> (NIBB)
 
@@ -167,7 +167,7 @@ $ express -o D3 Trinity.fasta D3.sam
 
 このあとの解析がしやすいように、サンプルごとに別のファイルに記録されているeXpressのカウントデータを、ひとつのファイルにまとめる。edgeRは、FPKMでなくカウントデータを入力としなければいけない。各、results.xprsファイルの、est_counts カラムを抜き出す。この作業にはやや煩雑なテキストデータ処理を要するので、筆者が用意したRubyスクリプト`merge_express_results.rb`を使って欲しい。スクリプトは、~/data/EX/prac1/Scripts/ にある。
 
-（注：軽微な修正があるので、最新版は、githubのレポジトリから取得してください。修正しなくても一応動きますが。
+（注：軽微な修正（カラム名がおかしくなる）があるので、最新版は、githubのレポジトリから取得してください。）
 https://github.com/nibb-gitc/gitc2018mar-rnaseq/blob/master/scripts/merge_express_results.rb )
 
 ```
@@ -217,7 +217,7 @@ c10001_g2_i1  0  1  0  0  1  2
 > plot(dat$D1 + 1, dat$D2+1, log="xy")
 
 (example of all-vs-all scatter plot)
-> pairs(dat, log="xy")
+> pairs(dat+1, log="xy")
 
 (example of comparison between D1vsD2 and D1vsL1)
 > par(mfrow=c(1,2))
@@ -295,6 +295,8 @@ NotSig 32361
 Up       702
 ```
 
+(edgeRのバージョンによって多少結果は異なる)。
+
 plotSmear (edgeRに含まれるMA描画ツール) でMA plotを描いてみよう。
 
 ```
@@ -339,7 +341,7 @@ $ blastx -query Trinity.fasta -db TAIR10.pep -num_threads 8 -max_target_seqs 1 \
        -evalue 1.0e-8 -outfmt 6 > blastx_results.txt
 ```
 
-上の例では、トップヒットだけをテーブル形式で出力している。（計算には時間がかかるため、参考のため結果ファイルをDataディレクトリに保存しておいた。）
+上の例では、トップヒットだけをテーブル形式で出力している。（計算に時間がかかるため、参考のため結果ファイルをDataディレクトリに保存しておいた。file name: blastx_results.txt）
 
 ## Compile results
 
