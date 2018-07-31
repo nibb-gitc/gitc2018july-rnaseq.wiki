@@ -41,7 +41,7 @@
 
 ### サンプルデータ
 
-* [サンプルデータ] coming soon
+* [サンプルデータ](http://www.nibb.ac.jp/cproom/gitc/)
 
 ### Errata
 
